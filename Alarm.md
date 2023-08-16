@@ -1,4 +1,4 @@
-## **Module Documentation: alarm.py**
+## **Module Documentation: orochi.alarm**
 
 ### **Introduction**
 
