@@ -1,4 +1,4 @@
-**Module Documentation: orochi.keyboard**
+## **Module Documentation: orochi.keyboard**
 
 This module provides functions to interact with keyboard input in a Python program. The functions in this module allow you to check the state of keys, detect key presses, releases, and more.
 
