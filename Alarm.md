@@ -1,4 +1,3 @@
-
 # ![](https://i.ibb.co/4ddXcbv/icons8-clock-50.png) Orochi Documentation - Alarm
 
 If your game requires functions to be precisely triggered after a certain amount of time, this module is perfect for you. The Alarm module allows you to execute functions after a predetermined time.
@@ -14,9 +13,9 @@ class Alarm
 
 ### Parameters:
 
-```python
-class Alarm(secounds : float,function : function|method ,debug : bool,debug_ID : str)
-```
+    ```python
+    class Alarm(secounds : float,function : function|method ,debug : bool,debug_ID : str)
+    ```
 
 -   `seconds`: This parameter receives the time in seconds after which the function will be executed. It is a required parameter.
     
@@ -30,10 +29,10 @@ class Alarm(secounds : float,function : function|method ,debug : bool,debug_ID :
 ### Attributes:
 
 -   `seconds`: You can modify the time in seconds at any moment by accessing this attribute. For example:
-```python
-my_timer = Alarm(10) # I don't like this timer, it's too long
-my_timer.seconds = 2  # I'll decrease the time
-```
+    ```python
+    my_timer = Alarm(10) # I don't like this timer, it's too long
+    my_timer.seconds = 2  # I'll decrease the time
+    ```
 - `active`: This attribute determines whether the `Alarm` is active or not. By default, it's active. If you want it to no longer execute any functions, regardless of whether it reached its time goal or not, change its value to `False`. Example:
 	```python
 	my_timer = Alarm(10)  # I want my timer to only add 10 and nothing more
