@@ -172,7 +172,7 @@ game = Game(500, 500, resizable=True)
 game.init()
 
 # Import necessary modules
-from orochi.math import lerp_color
+from orochi.utils import lerp_color
 from orochi.keyboard import is_any_key_down
 
 # Game update function
