@@ -104,7 +104,7 @@ game.init()
 # Importing required components
 from orochi.object import *
 from orochi.graphics import *
-from orochi.utils import random_color
+from orochi.community import random_color
 from orochi.alarm import Alarm
 from orochi.tag import Tag
 
