@@ -208,204 +208,115 @@ if(key_up("g")):
 
 ## Keys and Codes:
 ```json
-"0": 48,
-
-"1": 49,
-
-"2": 50,
-
-"3": 51,
-
-"4": 52,
-
-"5": 53,
-
-"6": 54,
-
-"7": 55,
-
-"8": 56,
-
-"9": 57,
-
-"backspace": 8,
-
-"tab": 9,
-
-"enter": 13,
-
-"shift": 16,
-
-"ctrl": 17,
-
-"alt": 18,
-
-"pausebreak": 19,
-
-"capslock": 20,
-
-"esc": 27,
-
-"space": 32,
-
-"pageup": 33,
-
-"pagedown": 34,
-
-"end": 35,
-
-"home": 36,
-
-"left": 263,
-
-"up": 265,
-
-"right": 262,
-
-"down": 264,
-
-"print_screen":44,
-
-"insert": 45,
-
-"delete": 46,
-
-"a": 65,
-
-"b": 66,
-
-"c": 67,
-
-"d": 68,
-
-"e": 69,
-
-"f": 70,
-
-"g": 71,
-
-"h": 72,
-
-"i": 73,
-
-"j": 74,
-
-"k": 75,
-
-"l": 76,
-
-"m": 77,
-
-"n": 78,
-
-"o": 79,
-
-"p": 80,
-
-"q": 81,
-
-"r": 82,
-
-"s": 83,
-
-"t": 84,
-
-"u": 85,
-
-"v": 86,
-
-"w": 87,
-
-"x": 88,
-
-"y": 89,
-
-"z": 90,
-
-"leftwindowkey": 91,
-
-"rightwindowkey": 92,
-
-"selectkey": 93,
-
-"numpad0": 96,
-
-"numpad1": 97,
-
-"numpad2": 98,
-
-"numpad3": 99,
-
-"numpad4": 100,
-
-"numpad5": 101,
-
-"numpad6": 102,
-
-"numpad7": 103,
-
-"numpad8": 104,
-
-"numpad9": 105,
-
-"multiply": 106,
-
-"add": 107,
-
-"subtract": 109,
-
-"decimalpoint": 110,
-
-"divide": 111,
-
-"f1": 112,
-
-"f2": 113,
-
-"f3": 114,
-
-"f4": 115,
-
-"f5": 116,
-
-"f6": 117,
-
-"f7": 118,
-
-"f8": 119,
-
-"f9": 120,
-
-"f10": 121,
-
-"f11": 122,
-
-"f12": 123,
-
-"numlock": 144,
-
-"scrolllock": 145,
-
-"semicolon": 186,
-
-"equalsign": 187,
-
-"comma": 188,
-
-"dash": 189,
-
-"period": 190,
-
-"forwardslash": 191,
-
-"graveaccent": 192,
-
-"openbracket": 219,
-
-"backslash": 220,
-
-"closebracket": 221,
-
-"singlequote": 222
+    "null": 0,
+    "apostrophe": 39,
+    "comma": 44,
+    "minus": 45,
+    "period": 46,
+    "slash": 47,
+    "zero": 48,
+    "one": 49,
+    "two": 50,
+    "three": 51,
+    "four": 52,
+    "five": 53,
+    "six": 54,
+    "seven": 55,
+    "eight": 56,
+    "nine": 57,
+    "semicolon": 59,
+    "equal": 61,
+    "a": 65,
+    "b": 66,
+    "c": 67,
+    "d": 68,
+    "e": 69,
+    "f": 70,
+    "g": 71,
+    "h": 72,
+    "i": 73,
+    "j": 74,
+    "k": 75,
+    "l": 76,
+    "m": 77,
+    "n": 78,
+    "o": 79,
+    "p": 80,
+    "q": 81,
+    "r": 82,
+    "s": 83,
+    "t": 84,
+    "u": 85,
+    "v": 86,
+    "w": 87,
+    "x": 88,
+    "y": 89,
+    "z": 90,
+    "left_bracket": 91,
+    "backslash": 92,
+    "right_bracket": 93,
+    "grave": 96,
+    "space": 32,
+    "escape": 256,
+    "enter": 257,
+    "tab": 258,
+    "backspace": 259,
+    "insert": 260,
+    "delete": 261,
+    "right": 262,
+    "left": 263,
+    "down": 264,
+    "up": 265,
+    "page_up": 266,
+    "page_down": 267,
+    "home": 268,
+    "end": 269,
+    "caps_lock": 280,
+    "scroll_lock": 281,
+    "num_lock": 282,
+    "print_screen": 283,
+    "pause": 284,
+    "f1": 290,
+    "f2": 291,
+    "f3": 292,
+    "f4": 293,
+    "f5": 294,
+    "f6": 295,
+    "f7": 296,
+    "f8": 297,
+    "f9": 298,
+    "f10": 299,
+    "f11": 300,
+    "f12": 301,
+    "left_shift": 340,
+    "left_control": 341,
+    "left_alt": 342,
+    "left_super": 343,
+    "right_shift": 344,
+    "right_control": 345,
+    "right_alt": 346,
+    "right_super": 347,
+    "kb_menu": 348,
+    "kp_0": 320,
+    "kp_1": 321,
+    "kp_2": 322,
+    "kp_3": 323,
+    "kp_4": 324,
+    "kp_5": 325,
+    "kp_6": 326,
+    "kp_7": 327,
+    "kp_8": 328,
+    "kp_9": 329,
+    "kp_decimal": 330,
+    "kp_divide": 331,
+    "kp_multiply": 332,
+    "kp_subtract": 333,
+    "kp_add": 334,
+    "kp_enter": 335,
+    "kp_equal": 336,
+    "back": 4,
+    "menu": 82,
+    "volume_up": 24,
+    "volume_down": 25
 ```
 
